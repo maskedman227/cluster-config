@@ -29,7 +29,7 @@ spec:
     envoy:
       enabled: false
     gatewayAPI:
-      enabled: false
+      enabled: true
     hubble:
       enabled: false
     ingressController:
