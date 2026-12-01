@@ -1,0 +1,12 @@
+---
+apiVersion: cilium.io/v2alpha1
+kind: CiliumL2AnnouncementPolicy
+metadata:
+  name: lab-l2-policy
+spec:
+  nodeSelector: {}
+  serviceSelector: {}
+  interfaces:
+    - "^ens18$"
+  externalIPs: false
+  loadBalancerIPs: true

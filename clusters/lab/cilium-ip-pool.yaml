@@ -1,0 +1,9 @@
+---
+apiVersion: cilium.io/v2
+kind: CiliumLoadBalancerIPPool
+metadata:
+  name: lab-ip-pool
+spec:
+  blocks:
+    - start: "10.0.0.200"
+      stop: "10.0.0.219"
