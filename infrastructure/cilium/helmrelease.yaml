@@ -35,6 +35,12 @@ spec:
     gatewayAPI:
       enabled: true
 
+    dashboards:
+      enabled: true
+      label: grafana_dashboard
+      labelValue: "1"
+      namespace: monitoring
+
     hubble:
       enabled: true
 
@@ -45,6 +51,12 @@ spec:
         enabled: false
 
       metrics:
+        dashboards:
+          enabled: true
+          label: grafana_dashboard
+          labelValue: "1"
+          namespace: monitoring
+
         enabled:
           - dns
           - drop
@@ -59,7 +71,6 @@ spec:
           interval: 30s
           labels:
             release: kube-prometheus-stack
-
     prometheus:
       enabled: true
       serviceMonitor:
@@ -92,6 +103,13 @@ spec:
 
     operator:
       replicas: 1
+
+      dashboards:
+        enabled: true
+        label: grafana_dashboard
+        labelValue: "1"
+        namespace: monitoring
+
       prometheus:
         enabled: true
         serviceMonitor:
