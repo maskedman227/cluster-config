@@ -48,7 +48,9 @@ spec:
         enabled: true
 
       ui:
-        enabled: false
+        enabled: true
+        service:
+          type: ClusterIP
 
       metrics:
         dashboards:
